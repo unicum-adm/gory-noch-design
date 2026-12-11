@@ -1,0 +1,13 @@
+/* Пометка витринной версии */
+.demo-note { position: fixed; z-index: 60; left: 20px; bottom: 20px; display: flex; align-items: center; gap: 8px; max-width: 420px; padding: 10px 8px 10px 18px; border-radius: 22px; background: rgb(11 6 23 / .92); color: var(--sneg); font-size: 14px; line-height: 1.35; box-shadow: 0 10px 34px rgb(11 6 23 / .35); }
+.demo-note a { color: var(--abrikos); text-underline-offset: 3px; }
+.demo-note button { flex: none; width: 36px; height: 36px; border: 0; border-radius: 50%; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+.demo-note button:hover { background: rgb(245 243 251 / .14); }
+.demo-line { display: block; margin-bottom: 6px; color: var(--abrikos); font-weight: 600; }
+.ftr .demo-foot { display: block; margin-top: 0; margin-bottom: 0; padding-top: 4px; padding-bottom: 30px; font-size: 15px; color: rgb(245 243 251 / .85); }
+.demo-foot a { color: inherit; text-underline-offset: 3px; }
+@media (max-width: 720px) {
+  .demo-note { left: 12px; right: 12px; bottom: 84px; max-width: none; }
+}
+body:has(.cart.open) .demo-note, body:has(.modal.open) .demo-note, body:has(.drawer.open) .demo-note { display: none; }
+body:has(.cookie.open) .demo-note, body:has(.gate) .demo-note { display: none; }
